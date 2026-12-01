@@ -131,7 +131,7 @@ def test_iespto_content(response_iespto: requests.Response):
 1. Comprime el proyecto lanzando el siguiente comando desde la carpeta de trabajo:
 
 ```console
-zip -r ets.zip . -x "./.venv/*" "*/__pycache__/*" "./ets.zip"
+zip -r ets.zip . -x "./.venv/*" "*cache*" "./ets.zip"
 ```
 
 2. Sube el fichero `ets.zip` a la entrega correspondiente del aula virtual.
