@@ -10,7 +10,7 @@
 6. Fija la versión de Python a 3.15.
 7. Sincroniza el proyecto `uv`.
 8. Ignora el entorno virtual Python para el control de versiones.
-9. Ignora los archivos compilados `*.pyc` y `__pycache__` para el control de versiones.
+9. Ignora `*.pyc` `__pycache__` `.pytest_cache` para el control de versiones.
 10. Añade y confirma los cambios en `git` con el mensaje: `Inicializa proyecto uv`
 11. Añade la dependencia `pytest` en el grupo _desarrollo_.
 12. Añade y confirma los cambios en `git` con el mensaje: `Añade pytest`
@@ -22,7 +22,7 @@ def fibo(n: int) -> list[int]:
     if n < 2:
         raise ValueError('n debe ser mayor o igual que 2')
     result = [0, 1]
-    for value in range(2, n):
+    for _ in range(2, n):
         result.append(result[-1] + result[-2])
     return result
 ```
